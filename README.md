@@ -62,9 +62,9 @@ Below is an actual structured JSON output extracted automatically by **Azure AI 
 
 ## 📸 Screenshots
 - **GitHub Actions Pipeline:**
-  ![Workflow Run](docs/actions-success.png)
+  ![Workflow Run](docs/actions-success.png?v=2)
 - **Azure Processed Output:**
-  ![Azure Blob](docs/azure-processed.png)
+  ![Azure Blob](docs/azure-processed.png?v=2)
 
 ---
 
