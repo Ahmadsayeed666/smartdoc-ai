@@ -66,3 +66,33 @@ Whenever a supported document is pushed to the `uploads/` folder, GitHub Actions
 
 \- GitHub Actions (CI/CD Automation)
 
+<div align="center">
+
+# 📄 SmartDoc AI
+### Automated Event-Driven Document Processing Pipeline on Azure
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)
+
+</div>
+
+---
+
+## 📌 Overview
+**SmartDoc AI** is an automated, event-driven cloud AI pipeline built with **Python**, **Microsoft Azure AI Document Intelligence**, **Azure Blob Storage**, and **GitHub Actions (CI/CD)**.
+
+Whenever a supported document or image is pushed to the `uploads/` folder, GitHub Actions automatically triggers the pipeline, extracts text and metadata using Azure AI, and stores the structured JSON output in Azure Blob Storage.
+
+---
+
+## 🏗️ Architecture Diagram
+
+```mermaid
+flowchart LR
+    A[📤 Upload File<br/>PDF / Office / Image] --> B[📁 GitHub Repo<br/>uploads/ folder]
+    B --> C[⚙️ GitHub Actions<br/>smartdoc.yml]
+    C --> D[🐍 Python Script<br/>test_smartdoc.py]
+    D --> E[🧠 Azure AI<br/>Document Intelligence]
+    E --> F[📦 Azure Blob Storage<br/>processed/ JSON]
