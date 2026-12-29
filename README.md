@@ -96,4 +96,3 @@ Whenever a supported document is pushed to the `uploads/` folder, GitHub Actions
 \- Microsoft Azure (AI Document Intelligence \& Blob Storage)
 
 \- GitHub Actions (CI/CD Automation)
-
