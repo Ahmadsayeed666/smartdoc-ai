@@ -40,6 +40,19 @@ flowchart LR
 
 ---
 
+## 📄 Sample Output (`Document_result.json`)
+Below is an actual structured JSON output extracted automatically by **Azure AI Document Intelligence** and saved in Azure Blob Storage (`processed/` container):
+
+```json
+{
+  "file_name": "Document.pdf",
+  "file_type": ".pdf",
+  "content": "INVOICE #INV-2026-0842\nDate: December 29, 2026\nDue Date: January 12, 2027\nFrom: CloudTech Solutions Ltd., Kuwait City, Kuwait\nBill To: SmartDoc AI Enterprise, East US Region\nTotal Due: $1,500.00",
+  "pages_count": 1
+}
+```
+---
+
 ## 📸 Screenshots
 - **GitHub Actions Pipeline:**
   ![Workflow Run](docs/actions-success.png)
