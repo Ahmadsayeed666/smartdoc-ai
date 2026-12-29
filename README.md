@@ -47,8 +47,15 @@ Below is an actual structured JSON output extracted automatically by **Azure AI 
 {
   "file_name": "Document.pdf",
   "file_type": ".pdf",
-  "content": "INVOICE #INV-2026-0842\nDate: December 29, 2026\nDue Date: January 12, 2027\nFrom: CloudTech Solutions Ltd., Kuwait City, Kuwait\nBill To: SmartDoc AI Enterprise, East US Region\nTotal Due: $1,500.00",
-  "pages_count": 1
+  "model_used": "prebuilt-invoice",
+  "pages_count": 1,
+  "content": "INVOICE #INV-2026-0842\nDate: December 29, 2026\nDue Date: January 12, 2027\nFrom:\nCloudTech Solutions Ltd.\nKuwait City, Kuwait\nbilling@cloudtech-demo.com\nBill To:\nSmartDoc AI Enterprise\nEast US Region\nDescription\nQty Unit Price Total\nAzure Cloud Architecture Review\n1\n$450.00\n$450.00\nAI Document Pipeline Deployment\n2\n$300.00\n$600.00\nGitHub Actions CI/CD Automation\n1\n$250.00\n$250.00\nSecurity & Secrets Audit\n1\n$200.00\n$200.00\nSubtotal: $1,500.00\nTax (0%): $0.00\nTotal Due: $1,500.00\nPayment Terms: Net 14 Days\nThank you for your business!",
+  "invoice_fields": {
+    "vendor_name": "CloudTech Solutions Ltd.",
+    "invoice_id": null,
+    "invoice_date": "2026-12-29",
+    "invoice_total": "$1500.0"
+  }
 }
 ```
 ---
