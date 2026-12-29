@@ -1,0 +1,32 @@
+name: SmartDoc AI Automation
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "uploads/**"
+  workflow_dispatch:
+
+jobs:
+  process-documents:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run SmartDoc AI Pipeline
+        env:
+          DI_ENDPOINT: ${{ secrets.DI_ENDPOINT }}
+          DI_KEY: ${{ secrets.DI_KEY }}
+          STORAGE_CONNECTION_STRING: ${{ secrets.STORAGE_CONNECTION_STRING }}
+        run: python test_smartdoc.py
