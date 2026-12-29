@@ -41,9 +41,10 @@ flowchart LR
 ---
 
 ## 📸 Screenshots
-> Add your screenshots inside a `docs/` folder in the repo, then uncomment the lines below:
-- **GitHub Actions Pipeline:** `![Workflow Run](docs/actions-success.png)`
-- **Azure Processed Output:** `![Azure Blob](docs/azure-processed.png)`
+- **GitHub Actions Pipeline:**
+  ![Workflow Run](docs/actions-success.png)
+- **Azure Processed Output:**
+  ![Azure Blob](docs/azure-processed.png)
 
 ---
 
